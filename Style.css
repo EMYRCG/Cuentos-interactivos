@@ -1,0 +1,120 @@
+/* Estilos básicos para la página */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f9;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    height: 100vh;
+    position: relative; /* Necesario para ::before */
+    overflow: hidden;   /* Evita desbordes por el blur */
+}
+
+/* Fondo GIF difuminado */
+body::before {
+    content: "";
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: url('Img/Nature.gif') no-repeat center center fixed;
+    background-size: cover;
+    z-index: -1;
+    opacity: 0.6;
+    filter: blur(5px);
+}
+
+/* Cabecera (donde están los botones) */
+header {
+    background-image: url(Img/depositphotos_30372207-stock-photo-wood-texture-background.jpg);
+    background-size: cover;
+    background-position: center;
+    color: rgb(0, 0, 0);
+    padding: 20px;
+    text-align: center;
+}
+
+/* Estilos para los botones */
+button {
+    background-color: #d99b63;
+    color: rgb(0, 0, 0);
+    padding: 10px 20px;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+    margin: 5px;
+}
+
+button:hover {
+    background-color: #946f4c;
+}
+
+/* Contenedor principal para mostrar la historia */
+main {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+/* Pie de página */
+footer {
+    background-color:  #d99b63;
+    color: rgb(0, 0, 0);
+    text-align: center;
+    padding: 10px;
+}
+
+/* Contenedor donde se muestra la historia y opciones */
+#historia-container {
+    max-width: 600px;
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+/* Formulario para crear la historia */
+#crearHistoriaForm {
+    max-width: 600px;
+    background-color: #000000;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+/* Etiquetas y campos de entrada en el formulario */
+#crearHistoriaForm label {
+    display: block;
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+#crearHistoriaForm textarea,
+#crearHistoriaForm input {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    margin-bottom: 10px;
+    border: 1px solid #000000;
+    border-radius: 5px;
+}
+
+/* Estilo para los botones de opción */
+.opcion {
+    display: inline-block;
+    background-color: #2196F3;
+    margin: 10px;
+    padding: 10px 20px;
+    font-size: 16px;
+    border-radius: 8px;
+}
+
+.opcion:hover {
+    background-color: #0b7dda;
+}

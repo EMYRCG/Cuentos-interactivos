@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cuentos Interactivos</title>
+    <link rel="stylesheet" href="Style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Cuentos Interactivos</h1>
+        <a href="NuevaHistguard.html">
+            <button id="crearHistoriaBtn">Crear Historia</button>
+        </a>
+        <button id="aumentarTamanoBtn">Aumentar tamaño de letra</button>
+        <button id="disminuirTamanoBtn">Disminuir tamaño de letra</button>
+        <button id="cambiarFondoBtn">Cambiar fondo</button>
+        <button id="narradorBtn">Activar narrador</button>
+    </header>
+
+    <main>
+        <div id="historia-container">
+            <!-- Aquí se mostrarán las historias y opciones interactivas -->
+        </div>
+        <div id="crearHistoriaForm" style="display: none;">
+            <h2>Crea tu Historia Interactiva</h2>
+            <label for="textoHistoria">Texto de la historia:</label>
+            <textarea id="textoHistoria" rows="4" cols="50"></textarea><br>
+            <label for="opcion1">Texto de la Opción 1:</label>
+            <input type="text" id="opcion1"><br>
+            <label for="opcion2">Texto de la Opción 2:</label>
+            <input type="text" id="opcion2"><br>
+            <label for="final1">Texto para Final 1:</label>
+            <textarea id="final1" rows="4" cols="50"></textarea><br>
+            <label for="final2">Texto para Final 2:</label>
+            <textarea id="final2" rows="4" cols="50"></textarea><br>
+            <button id="guardarHistoriaBtn">Guardar Historia</button>
+            <button id="cancelarHistoriaBtn">Cancelar</button>
+        </div>
+    </main>
+
+    <footer>
+        <p>Creado por Mario Alberto</p>
+    </footer>
+
+    <script src="java.js"></script>
+</body>
+</html>
